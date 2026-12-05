@@ -34,3 +34,8 @@
 Target: homepage about 4–5 screens on a phone. Figma phone frames are updated alongside the code.
 
 Admin-managed sections keep their per-device visibility switches; these changes apply to how each section renders on phones.
+
+## Delivery
+
+- Website: omp-storefront `6fd0675`, live 2026-12-05. Measured at 375 px: homepage 8,590 → 3,623 px; Visiting Cards page 5,914 → 4,560 px.
+- Figma (page "05 — Storefront Mobile", SF-HOME-01-M; page "06 — Product Configuration", SF-PDP-01-M … SF-PDP-07-M), 2026-12-05: removed content is hidden (not deleted) so it can be restored; hero photo moved first; product-page price table and details shown as collapsed "Prices by quantity" and "Product details" rows using the Accordion Item component.
