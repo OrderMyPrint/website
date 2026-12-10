@@ -16,3 +16,21 @@ Use on light backgrounds. The wordmark is navy, so on dark backgrounds place the
 Replace these when the vector master arrives.
 
 Figma: the `Logo` component set (Lockup / Compact / Mark) uses these three files (fit, not cropped) since 2026-11-09; every instance follows it.
+
+## Brand kit and site photos (`brand-kit/`, 2026-12-10)
+
+Approved by the Director ("New photos + real logo"; then "go ahead with the rest in this style"),
+see `docs/approvals/brand-kit-images-approval.md`.
+
+| File | What it is |
+| --- | --- |
+| `brand-kit/brand-kit-artwork.cjs` | Draws the flat OMP brand-kit designs (visiting card front/back, letterhead, DL envelope, tri-fold brochure, A5 flyer, round stickers, sticker sheet, DTF film, staff ID card, proof sheet, T-shirt prints for white and navy fabric). Colours are sampled from the logo (cyan → violet → magenta → orange → yellow, navy); the ring motif echoes the logo's double outline. The logo files above are placed in, scaled only. |
+| `brand-kit/artwork/` | The output of that script, ready to reuse. |
+| `brand-kit/brand-photos.cjs` + `scenes.json` | Lays the artwork onto blank AI-generated backgrounds/mockups (stack edges, soft shadows, multiply for print on paper/fabric/kraft) and writes the 17 storefront photos in `omp-storefront/public/images` (same file names). |
+
+Rules kept: the image generator never drew the logo or any lettering (blank products and empty
+surfaces only; the source frames are in Figma). Contact lines are placeholder bars; the only sample
+words are "Your Name" and "Designation". No prices, addresses or phone numbers appear.
+
+Run (from `brand-kit/`, with the blank backgrounds in a `mock/` folder):
+`node brand-kit-artwork.cjs artwork && node brand-photos.cjs scenes.json artwork mock <out-dir>`

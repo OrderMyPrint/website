@@ -1,0 +1,684 @@
+{
+ "hero": {
+  "bg": "kit.png",
+  "items": [
+   {
+    "art": "letterhead",
+    "cx": 243,
+    "cy": 304,
+    "w": 346,
+    "h": 464,
+    "blend": "multiply"
+   },
+   {
+    "art": "envelope",
+    "cx": 656,
+    "cy": 200,
+    "w": 386,
+    "h": 158,
+    "blend": "multiply"
+   },
+   {
+    "art": "card-front",
+    "cx": 986,
+    "cy": 260,
+    "w": 166,
+    "h": 96,
+    "blend": "multiply"
+   },
+   {
+    "art": "card-front",
+    "cx": 986,
+    "cy": 377,
+    "w": 166,
+    "h": 98,
+    "blend": "multiply"
+   },
+   {
+    "art": "card-back",
+    "cx": 995,
+    "cy": 133,
+    "w": 172,
+    "h": 102,
+    "shadow": false
+   },
+   {
+    "art": "sticker-white",
+    "cx": 1166,
+    "cy": 150,
+    "w": 92,
+    "shadow": false
+   },
+   {
+    "art": "sticker-navy",
+    "cx": 1166,
+    "cy": 256,
+    "w": 92,
+    "shadow": false
+   },
+   {
+    "art": "sticker-gradient",
+    "cx": 1166,
+    "cy": 363,
+    "w": 92,
+    "shadow": false
+   },
+   {
+    "art": "brochure-flap",
+    "cx": 217,
+    "cy": 755,
+    "w": 145,
+    "h": 340,
+    "blend": "multiply"
+   },
+   {
+    "art": "brochure-back",
+    "cx": 363,
+    "cy": 755,
+    "w": 147,
+    "h": 340,
+    "blend": "multiply"
+   },
+   {
+    "art": "brochure-cover",
+    "cx": 513,
+    "cy": 755,
+    "w": 153,
+    "h": 340,
+    "blend": "multiply"
+   },
+   {
+    "art": "tee-print",
+    "cx": 972,
+    "cy": 670,
+    "w": 300,
+    "blend": "multiply"
+   }
+  ],
+  "size": [
+   1152,
+   928
+  ]
+ },
+ "product-visiting-cards": {
+  "bg": "bg-paper.png",
+  "items": [
+   {
+    "art": "card-back",
+    "cx": 420,
+    "cy": 470,
+    "w": 430,
+    "h": 246,
+    "rot": -9,
+    "stack": 7
+   },
+   {
+    "art": "card-front",
+    "cx": 790,
+    "cy": 430,
+    "w": 430,
+    "h": 246,
+    "rot": 5,
+    "stack": 3
+   },
+   {
+    "art": "card-front",
+    "cx": 640,
+    "cy": 720,
+    "w": 430,
+    "h": 246,
+    "rot": -3
+   }
+  ],
+  "size": [
+   1200,
+   896
+  ]
+ },
+ "product-letter-pads": {
+  "bg": "bg-desk.png",
+  "items": [
+   {
+    "art": "letterhead",
+    "cx": 560,
+    "cy": 480,
+    "w": 560,
+    "h": 751,
+    "rot": -4,
+    "stack": 6
+   },
+   {
+    "art": "card-front",
+    "cx": 1000,
+    "cy": 760,
+    "w": 280,
+    "h": 160,
+    "rot": 9
+   }
+  ],
+  "size": [
+   1200,
+   896
+  ]
+ },
+ "product-corporate-t-shirts": {
+  "bg": "tee.png",
+  "items": [
+   {
+    "art": "tee-print",
+    "cx": 632,
+    "cy": 360,
+    "w": 420,
+    "blend": "multiply"
+   }
+  ],
+  "size": [
+   1200,
+   896
+  ]
+ },
+ "product-envelopes": {
+  "bg": "bg-paper.png",
+  "size": [
+   1200,
+   896
+  ],
+  "items": [
+   {
+    "art": "envelope",
+    "cx": 560,
+    "cy": 380,
+    "w": 640,
+    "rot": -9
+   },
+   {
+    "art": "envelope",
+    "cx": 640,
+    "cy": 530,
+    "w": 640,
+    "rot": -2
+   },
+   {
+    "art": "envelope",
+    "cx": 600,
+    "cy": 690,
+    "w": 640,
+    "rot": 4
+   },
+   {
+    "art": "card-back",
+    "cx": 1010,
+    "cy": 770,
+    "w": 250,
+    "rot": 12,
+    "stack": 4
+   }
+  ]
+ },
+ "product-brochures": {
+  "bg": "bg-desk.png",
+  "size": [
+   1200,
+   896
+  ],
+  "items": [
+   {
+    "art": "brochure-spread",
+    "cx": 480,
+    "cy": 430,
+    "w": 740,
+    "rot": -3
+   },
+   {
+    "art": "brochure-cover",
+    "cx": 1030,
+    "cy": 620,
+    "w": 220,
+    "rot": 8,
+    "stack": 4
+   }
+  ]
+ },
+ "product-stickers": {
+  "bg": "bg-paper.png",
+  "size": [
+   1200,
+   896
+  ],
+  "items": [
+   {
+    "art": "sticker-sheet",
+    "cx": 430,
+    "cy": 500,
+    "w": 470,
+    "rot": -5
+   },
+   {
+    "art": "sticker-white",
+    "cx": 800,
+    "cy": 390,
+    "w": 190
+   },
+   {
+    "art": "sticker-navy",
+    "cx": 975,
+    "cy": 520,
+    "w": 190
+   },
+   {
+    "art": "sticker-gradient",
+    "cx": 800,
+    "cy": 640,
+    "w": 190
+   },
+   {
+    "art": "sticker-white",
+    "cx": 1000,
+    "cy": 760,
+    "w": 140
+   }
+  ]
+ },
+ "product-dtf-stickers": {
+  "bg": "slate-tee.png",
+  "size": [
+   1200,
+   896
+  ],
+  "items": [
+   {
+    "art": "tee-print-dark",
+    "cx": 958,
+    "cy": 540,
+    "w": 380,
+    "opacity": 0.94,
+    "shadow": false
+   },
+   {
+    "art": "dtf-sheet",
+    "cx": 360,
+    "cy": 480,
+    "w": 620,
+    "rot": -4
+   }
+  ]
+ },
+ "category-stationery": {
+  "bg": "wide-paper.png",
+  "size": [
+   1376,
+   768
+  ],
+  "items": [
+   {
+    "art": "letterhead",
+    "cx": 500,
+    "cy": 440,
+    "w": 380,
+    "rot": -4,
+    "stack": 3
+   },
+   {
+    "art": "envelope",
+    "cx": 900,
+    "cy": 300,
+    "w": 520,
+    "rot": 3
+   },
+   {
+    "art": "card-back",
+    "cx": 850,
+    "cy": 570,
+    "w": 250,
+    "rot": -6,
+    "stack": 6
+   },
+   {
+    "art": "card-front",
+    "cx": 1120,
+    "cy": 600,
+    "w": 250,
+    "rot": 4
+   }
+  ]
+ },
+ "category-marketing": {
+  "bg": "wide-desk.png",
+  "size": [
+   1376,
+   768
+  ],
+  "items": [
+   {
+    "art": "flyer",
+    "cx": 380,
+    "cy": 420,
+    "w": 330,
+    "rot": -6,
+    "stack": 3
+   },
+   {
+    "art": "brochure-spread",
+    "cx": 850,
+    "cy": 420,
+    "w": 540,
+    "rot": 3
+   },
+   {
+    "art": "sticker-gradient",
+    "cx": 1200,
+    "cy": 560,
+    "w": 150
+   },
+   {
+    "art": "sticker-white",
+    "cx": 1190,
+    "cy": 720,
+    "w": 130
+   },
+   {
+    "art": "sticker-navy",
+    "cx": 1330,
+    "cy": 650,
+    "w": 120
+   }
+  ]
+ },
+ "category-transfers": {
+  "bg": "navy-tee-flat.png",
+  "size": [
+   1376,
+   768
+  ],
+  "items": [
+   {
+    "art": "tee-print-dark",
+    "cx": 440,
+    "cy": 330,
+    "w": 380,
+    "opacity": 0.94,
+    "shadow": false
+   },
+   {
+    "art": "dtf-sheet",
+    "cx": 1140,
+    "cy": 430,
+    "w": 520,
+    "rot": 5
+   }
+  ]
+ },
+ "category-merchandise": {
+  "bg": "tee-pair.png",
+  "size": [
+   1376,
+   768
+  ],
+  "items": [
+   {
+    "art": "tee-print",
+    "cx": 285,
+    "cy": 440,
+    "w": 300,
+    "blend": "multiply"
+   },
+   {
+    "art": "tee-print-dark",
+    "cx": 782,
+    "cy": 440,
+    "w": 300,
+    "opacity": 0.94,
+    "shadow": false
+   },
+   {
+    "art": "id-card",
+    "cx": 1200,
+    "cy": 330,
+    "w": 200,
+    "rot": 6
+   },
+   {
+    "art": "sticker-gradient",
+    "cx": 1170,
+    "cy": 620,
+    "w": 140
+   },
+   {
+    "art": "sticker-white",
+    "cx": 1320,
+    "cy": 580,
+    "w": 140
+   },
+   {
+    "art": "sticker-navy",
+    "cx": 1300,
+    "cy": 730,
+    "w": 120
+   }
+  ]
+ },
+ "bulk-kit": {
+  "bg": "bg-desk.png",
+  "size": [
+   1264,
+   848
+  ],
+  "items": [
+   {
+    "art": "letterhead",
+    "cx": 290,
+    "cy": 440,
+    "w": 300,
+    "rot": -3,
+    "stack": 8
+   },
+   {
+    "art": "envelope",
+    "cx": 690,
+    "cy": 250,
+    "w": 420,
+    "rot": 2,
+    "stack": 6
+   },
+   {
+    "art": "card-front",
+    "cx": 600,
+    "cy": 480,
+    "w": 220,
+    "rot": -5,
+    "stack": 8
+   },
+   {
+    "art": "card-back",
+    "cx": 870,
+    "cy": 450,
+    "w": 220,
+    "rot": 4,
+    "stack": 8
+   },
+   {
+    "art": "flyer",
+    "cx": 1010,
+    "cy": 660,
+    "w": 240,
+    "rot": 6,
+    "stack": 6
+   },
+   {
+    "art": "brochure-cover",
+    "cx": 720,
+    "cy": 720,
+    "w": 150,
+    "rot": -4,
+    "stack": 6
+   },
+   {
+    "art": "sticker-gradient",
+    "cx": 520,
+    "cy": 720,
+    "w": 120
+   },
+   {
+    "art": "sticker-navy",
+    "cx": 560,
+    "cy": 830,
+    "w": 110
+   }
+  ]
+ },
+ "process": {
+  "bg": "proof-table.png",
+  "size": [
+   1152,
+   928
+  ],
+  "items": [
+   {
+    "art": "proof-sheet",
+    "cx": 620,
+    "cy": 520,
+    "w": 860,
+    "rot": -2
+   },
+   {
+    "art": "card-front",
+    "cx": 1080,
+    "cy": 800,
+    "w": 230,
+    "rot": 8,
+    "stack": 5
+   }
+  ]
+ },
+ "idea-packaging": {
+  "bg": "kraft-box.png",
+  "size": [
+   1200,
+   896
+  ],
+  "items": [
+   {
+    "art": "tee-print",
+    "cx": 532,
+    "cy": 450,
+    "w": 440,
+    "blend": "multiply"
+   },
+   {
+    "art": "sticker-navy",
+    "cx": 890,
+    "cy": 740,
+    "w": 130,
+    "shadow": false
+   },
+   {
+    "art": "card-front",
+    "cx": 330,
+    "cy": 860,
+    "w": 260,
+    "rot": -6
+   }
+  ]
+ },
+ "idea-team": {
+  "bg": "team-tees.png",
+  "size": [
+   1200,
+   896
+  ],
+  "items": [
+   {
+    "art": "tee-print-dark",
+    "cx": 243,
+    "cy": 340,
+    "w": 250,
+    "opacity": 0.94,
+    "shadow": false
+   },
+   {
+    "art": "tee-print",
+    "cx": 640,
+    "cy": 340,
+    "w": 260,
+    "blend": "multiply"
+   },
+   {
+    "art": "tee-print-dark",
+    "cx": 1035,
+    "cy": 340,
+    "w": 250,
+    "opacity": 0.94,
+    "shadow": false
+   },
+   {
+    "art": "id-card",
+    "cx": 330,
+    "cy": 740,
+    "w": 170,
+    "rot": -8
+   },
+   {
+    "art": "id-card",
+    "cx": 560,
+    "cy": 745,
+    "w": 170,
+    "rot": 3
+   },
+   {
+    "art": "id-card",
+    "cx": 790,
+    "cy": 735,
+    "w": 170,
+    "rot": -2
+   },
+   {
+    "art": "sticker-gradient",
+    "cx": 1020,
+    "cy": 730,
+    "w": 140
+   },
+   {
+    "art": "sticker-white",
+    "cx": 1150,
+    "cy": 810,
+    "w": 120
+   }
+  ]
+ },
+ "idea-cafe": {
+  "bg": "cafe.png",
+  "size": [
+   1200,
+   896
+  ],
+  "items": [
+   {
+    "art": "flyer",
+    "cx": 480,
+    "cy": 580,
+    "w": 380,
+    "rot": -5
+   },
+   {
+    "art": "card-front",
+    "cx": 890,
+    "cy": 520,
+    "w": 260,
+    "rot": 8,
+    "stack": 3
+   },
+   {
+    "art": "sticker-gradient",
+    "cx": 860,
+    "cy": 770,
+    "w": 150
+   },
+   {
+    "art": "sticker-white",
+    "cx": 1020,
+    "cy": 700,
+    "w": 130
+   }
+  ]
+ }
+}
