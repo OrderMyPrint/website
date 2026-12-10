@@ -1,0 +1,68 @@
+# Approval — Homepage visual redesign (v2)
+
+| | |
+|---|---|
+| Date | 2026-12-10 |
+| Status | **Approved** |
+| Approved by | Director (in chat: chose "Approve as shown (Recommended)" on the mockup, 2026-12-10) |
+| Scope | Storefront homepage (SF-HOME-01) on desktop, tablet and phone; shared homepage section styles; Figma SF-HOME-01 |
+| Mockup | `docs/design/mockups/homepage-v2.html` (open with the storefront dev server running on :3100 for photos) |
+
+## Request
+
+"take home page visual web page content style and design reference highly motivated from the https://theboxandlabelco.com/"
+
+Following CLAUDE.md, only the reference site's **layout and visual-style pattern** is used. Its wording, photos, logo, colours, claims and business rules are not. All text in the mockup is today's Order My Print homepage copy. Prices are the catalogue's current "From" prices, read live on the site. Photos are ours.
+
+## What changes (style)
+
+| Pattern taken from the reference | How it looks for OMP |
+|---|---|
+| Thin moving strip above the header | Navy strip scrolling our four assurance points + file types (no counts or claims we can't prove). Stops for reduced-motion users. |
+| Full-width colour hero with dot texture, framed photo | Navy hero with a light dot texture; headline with logo-spectrum highlight; photo in a thick dark frame with hard shadow and a "From ₹…" tag; slide dots (admin can add slides). |
+| Chunky cards: thick outline, rounded, hard offset shadow | All product / category cards get a 3 px navy outline, 20 px corners, 5 px hard shadow, yellow round arrow button; lift on hover. |
+| Eyebrow label with a short rule | Small magenta caps label with a rule above every section heading. |
+| Pill buttons with hard shadow that "press in" | Yellow (primary) and white (secondary) pill buttons, navy outline. |
+| Alternating pale bands | White → cream (How it works, FAQ) → sky (Price estimator) → dark (Ideas) → magenta (Bulk quote). |
+| Carousels with square arrow buttons | Popular products and Categories scroll sideways with ← → buttons (swipe on phones). |
+| Dark gallery in a mosaic | "Ideas & inspiration" on dark navy with dots, one large tile + four small, captions over the photo. |
+| Centred "About us" block with two buttons | New short About block (copy from our About page) with "More about us" and "Contact us". |
+
+## Section order
+
+Moving strip · Header (approved one-row menu) · Hero · Popular products · How it works · Categories · Price estimator · Ideas & inspiration · Bulk quote band · About · FAQ · Footer (unchanged).
+
+## Not included
+
+- Customer stories / testimonials: the reference has them, but we have no real customer stories yet. Left out rather than invented; can be added when the Director supplies real ones.
+- Footer and fonts: unchanged (Montserrat / Inter, logo-led palette).
+- No new prices, claims, turnaround or integrations.
+
+## Build notes (after approval)
+
+- Homepage stays editable in admin → Website content (same blocks). Adds an "About" block type and a "mosaic" layout option for the gallery; no database migration (pages are JSON).
+- Section styles live in the storefront's homepage block components; other pages that use the same blocks get the same look.
+- Figma SF-HOME-01 (desktop, tablet, phone) updated to match.
+- Checks: desktop / tablet / phone screenshots, keyboard focus on carousels, colour contrast (white on navy and magenta, navy on yellow all pass AA), reduced-motion.
+
+## Decision
+
+Approved as shown in the mockup, then **narrowed the same day**: "keep the below hero visuals same as previous home page" → Director chose "Only redesign the hero". So only the hero gets the new style (dotted navy band, spectrum headline highlight, framed photo with hard shadow, price tag, pill buttons). Every section below the hero keeps today's look, order and photos. The rest of the mockup is kept for reference only.
+
+## Delivery (2026-12-10)
+
+Storefront commit `5ce5807` (omp-storefront, main).
+
+| Approved | Delivered | Difference |
+|---|---|---|
+| Hero: dotted navy band | Done — navy band with a light dot texture | — |
+| Spectrum headline highlight | Last three words of the headline (as edited in admin) get the logo-spectrum gradient, without its dark end so it stays readable on navy | Automatic: works for any headline of 5+ words |
+| Framed photo with hard shadow | Done — thick dark frame, slight tilt, hard shadow; two spectrum sparkles | Phones: no tilt or sparkles, smaller shadow |
+| Price tag on the photo | Existing price card restyled (outline + hard shadow); same text as before | Kept today's "Visiting cards · 500 pcs" card rather than the mockup's "From ₹399" tag |
+| Pill buttons | New button styles `pop` (yellow) and `popLight` (white) | Used only in the hero |
+| Slide dots | Not built | The hero has one slide; dots would mislead |
+| Sections below the hero | Unchanged (Director: "Only redesign the hero") | — |
+
+Checks: type-check, lint and production build pass; viewed at 1440, 768 and 375 px (no sideways scroll); white on navy and navy on yellow pass WCAG AA.
+
+Pending: Figma SF-HOME-01 hero frames to be updated to match.
