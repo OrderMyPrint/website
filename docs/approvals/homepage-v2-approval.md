@@ -65,4 +65,18 @@ Storefront commit `5ce5807` (omp-storefront, main).
 
 Checks: type-check, lint and production build pass; viewed at 1440, 768 and 375 px (no sideways scroll); white on navy and navy on yellow pass WCAG AA.
 
-Pending: Figma SF-HOME-01 hero frames to be updated to match.
+## Follow-up instructions (2026-12-10, Director in chat)
+
+1. "make lesser content from the hero section and make adjust the height of the hero in such a way that while opening the website the header and hero must cover the entire screen height"
+2. "and give slider same as the reference website"
+
+Delivered in storefront `9761858`:
+
+| Instruction | Delivered |
+|---|---|
+| Less content | The hero shows overline, headline, one paragraph and its buttons. The three value points and the note line are no longer shown (still stored in admin, unused). On short screens (under 760 px tall) the paragraph is hidden too; on phones it already was. |
+| Header + hero = first screen | The hero's height is the screen height minus the header's measured height (`--omp-header-full`, set by HeaderScroll; announcement bar included). The headline scales with screen width and height. Checked at 1920×1080, 1440×900, 1366×768, 1280×720, 1024×768, 1000×700, 820×1180, 768×1024, 414×896, 390×844, 375×667 and 360×740: exact fit. Only unusually short windows (e.g. 960×600) run slightly longer, so nothing gets cut off. |
+| Slider like the reference | Slide pattern follows the reference (one theme per slide: eyebrow, headline, one "Shop …" button, big photo; dots under the copy). Slide 1 = the admin hero. Slides 2–5 are built automatically from the live catalogue: each category's own summary (eyebrow), name (headline), description, photo, a "Shop {category}" button, and its lowest "From" price. No new copy or prices were written. |
+| Accessibility | Auto-advances every 6 s, pauses on hover or keyboard focus, has a pause/play button (WCAG 2.2.2), never auto-moves with reduced motion; dots are labelled buttons; hidden slides are inert; swipe on phones. Only slide 1's headline is the page's H1. |
+
+Pending: Figma SF-HOME-01 hero frames (desktop, tablet, phone) to be updated to match — Button "Pop" / "Pop Light" variants already added to the Figma Button component.
