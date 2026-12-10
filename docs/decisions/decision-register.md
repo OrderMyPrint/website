@@ -43,7 +43,7 @@ Status values: **OPEN** (needs the Director) · **PROPOSED** (default recommende
 | D-06b | Shipping approach | Phase 6 | R1 = manual AWB entry; aggregator later |
 | D-07 | Transactional email provider | Phase 6 | — |
 | D-08 | Real business data: materials, GSM, sizes, MOQs, prices or cost rates, turnaround, HSN/SAC and GST rates | Before UAT (Phase 7) | Business + CA |
-| D-09 | Policies: refund/cancellation, shipping, privacy, terms, grievance officer details, artwork retention period | Before UAT | Business + legal |
+| D-09 | Policies: refund/cancellation, shipping, privacy (incl. voice search: the browser sends speech to Google/Apple to turn it into text — header-menu-approval.md), terms, grievance officer details, artwork retention period | Before UAT | Business + legal |
 | D-10 | Error tracking: self-hosted vs SaaS | Before staging | SaaS fits Vercel hosting; cost/benefit |
 | D-21 | Domain / subdomains | Phase 8 | Not chosen; nothing registered |
 | D-22 | Invoice point (on payment vs on dispatch), numbering series, e-invoicing applicability | Phase 3 | CA |
