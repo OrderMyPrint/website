@@ -85,7 +85,7 @@ Figma (2026-12-10): SF-HOME-01 hero updated on desktop (1440×900 screen: 79 px 
 
 "the img on the slider have the square shaed only on each slide make the frame to be animated and on each slide the frame must be different like circles hover around, droplets bigger size hiver etc"
 
-Delivered in storefront `adacf60`: each slide's photo has its own animated frame, in this order (repeats if more slides are added):
+Delivered in storefront `adacf60` (fixes `3878c89`: pausing no longer hides the next photo; `291e51d`: price tag in front of the photo): each slide's photo has its own animated frame, in this order (repeats if more slides are added):
 
 | Slide | Frame | Motion |
 |---|---|---|
