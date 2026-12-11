@@ -126,6 +126,7 @@ Admin (separate app): Overview · Catalogue · Pricing · Orders · Quotations �
 | SF-HELP-03 | Policy page template (shipping, refund & cancellation, privacy, terms) | ✓ | ✓ | — |
 | SF-HELP-04 | Artwork guidelines | ✓ | ✓ | — |
 | SF-ERR-01 | 404 / 500 | ✓ | ✓ | — |
+| SF-ABOUT-01 | About us (added 2026-12-11; see `docs/approvals/about-page-approval.md`) | ✓ | — (stacks in one column) | — |
 
 ### 6.1a Storefront overlays (added in the 2026-11-04 UX audit)
 SF-CONSENT-01/02 (cookie banner, preferences) · SF-TRK-02 (tracking OTP) · SF-PDP-07b (size guide) · SF-PDP-01c-M (price breakdown sheet) · SF-CART-03 (remove item) · SF-CHK-02b (address modal) · SF-QUO-01b (quote OTP) · SF-ACC-06d (decline quote) · SF-ACC-03b (order help) · SF-ACC-04b (revision received) · SF-ACC-04c (cancel item) · SF-ACC-07b/c/d (add address, invite member, change number). The `-M` suffix marks the mobile sheet version. Full list: `ux-audit-2026-11-04.md` §3.

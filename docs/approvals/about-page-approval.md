@@ -61,5 +61,5 @@ These lines were written for this page. They describe only what the site already
 ## Status
 
 - Live on the storefront once Vercel finishes deploying 3c0ade6.
-- Figma: not yet updated for this page.
+- Figma (2026-12-11): new desktop screen **SF-ABOUT-01 · About us** was added to the storefront Desktop page, matching storefront 3c0ade6 section by section. The story photo is the same process photo, the icons are Lucide components, and the CTA uses the Pop / Pop Light buttons. The mission and vision cards are labelled DRAFT in Figma until the Director signs off the copy. There is no phone frame yet. The page stacks the same sections in one column.
 - The draft copy is awaiting Director sign-off.

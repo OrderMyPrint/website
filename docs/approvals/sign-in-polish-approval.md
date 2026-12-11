@@ -15,4 +15,10 @@ Delivered (storefront 144ec7a, pushed to main):
 - Site-wide: the page body is now a flex column, so the footer always reaches the bottom of the screen on short pages.
 - No new facts were added. The benefit list is the same as before, and the OTP flow is unchanged (still a pre-launch notice on submit).
 - Checked at 1440×900, 2000×1300 and 375×812: the footer ends exactly at the bottom of the page, there is no sideways scroll, the homepage's pinned hero still works, and the build passes.
-- Figma: not yet updated.
+- Figma (2026-12-11): SF-AUTH-01 desktop and SF-AUTH-01-M phone were redrawn to match.
+  - New components:
+    - Lucide icons as `Icon / Lucide / …`
+    - `Sign-in / Benefit card`, with Title, Detail and swappable Icon properties
+  - Desktop: navy brand panel on the left; centred form card on the right, with step chips and the bulk-quote link.
+  - Phone: form card first, benefits panel below.
+  - The pre-launch notice Alert is kept in the frame but hidden, because it only shows after "Send OTP".

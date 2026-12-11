@@ -95,7 +95,7 @@ Delivered in storefront `adacf60` (fixes `3878c89`: pausing no longer hides the 
 | 4 | Arch | arch-shaped photo; coloured ripples spread from the top corner; a yellow ball bounces |
 | 5 | Card | rounded card rocks slightly; spectrum confetti tumbles around it |
 
-Motion stops on hidden slides, when the visitor presses the slider's pause button, and entirely with reduced motion. Header + hero still fill the first screen exactly (checked 1440×900, 768×1024, 375×812; no sideways scroll). Figma not yet updated for the frames.
+Motion stops on hidden slides, when the visitor presses the slider's pause button, and entirely with reduced motion. Header + hero still fill the first screen exactly (checked 1440×900, 768×1024, 375×812; no sideways scroll). Figma: frames added on 2026-12-11, see "Figma update" below.
 
 ## Director follow-up — hero backgrounds, photo fit, pinned scroll (2026-12-11)
 
@@ -115,10 +115,24 @@ Delivered (storefront 3fb7818, pushed to main):
 - The animated frame keeps its shape. A soft, blurred copy of the photo fills it, and the whole photo sits inside at its real proportions, so nothing is cut off. A first try with coloured backplates was rejected by the Director ("looks even worse") and replaced the same day.
 - The hero stays pinned under the header and gently shrinks and dims as the page scrolls. The sections after it, and the footer, slide up over it. With reduced motion turned on, the hero still stays pinned but does not shrink or dim.
 - Checked at 1440×900 and 375×812: each photo fits fully inside its frame (measured), there is no sideways scroll, and the production build passes.
-- Figma: not yet updated for these changes.
+- Figma: updated on 2026-12-11, see "Figma update" below.
 
 ### Follow-up — photo covers the frame (2026-12-11)
 
 > "the blurry effect looks good but not upto the mark make the image covered into the frame"
 
 Delivered (storefront f115b60): the blurred fill is gone. Each animated frame now takes its photo's own proportions (measured when the photo loads), and the photo covers it edge to edge, so only the frame's rounded corners trim it. The orbit frame is now an oval, with rings that follow its shape. Checked at 1440×900 and 375×812: frame and photo proportions match (1.24 and 1.79), there is no sideways scroll, and the build passes.
+
+### Figma update (2026-12-11)
+
+> "update the figma with all these changes"
+
+- **Components page:** four new texture components beside `Texture / Dots`: `Texture / Pinstripes`, `Texture / Grid`, `Texture / Rings` and `Texture / Chevrons`.
+- **Desktop page:** a new board, "SF-HOME-01 · Hero slider · 5 slides · Desktop", shows all five slides side by side. Each slide has:
+  - its own gradient and pattern (Ink/Dots, Ocean/Pinstripes, Berry/Grid, Violet/Rings, Teal/Chevrons);
+  - its frame shape (blob, oval orbit, drop, arch, card) with the photo covering it;
+  - its price card, using the live prices.
+  The board also has notes on the pinned scroll and the shrink-and-dim effect.
+- **SF-HOME-01 hero:** desktop, tablet and phone now show slide 1: ink gradient, with the photo in its frame, navy outline and hard shadow.
+- Motion (frame animation, cross-fades, pinned scroll) is described in the board notes. Figma frames are static.
+
