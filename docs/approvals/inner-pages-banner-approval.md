@@ -164,7 +164,28 @@ Mobile screens now showing the banner:
 | SF-QUO-01-M Bulk quote `41:1414` | Berry | `205:11472` |
 | SF-CART-01-M Cart `39:818` | Berry | `205:11517` |
 
-Still to do in Figma:
-- **Mobile forms:** below the banner, the Contact, Track and Quote mobile forms still use their older layouts. On the site these become a single column with the form first, raised 40 px into the banner.
-- **Screens with no title block to replace:** SF-SRCH-01-M (predictive overlay) and the SF-PLP-01-M filter-sheet state.
-- **Quote follow-on states** (SF-QUO-01b OTP and others) still show the earlier form design.
+### Third pass (2026-12-11): phone forms and quote OTP states
+
+**Phone Contact, Track and Bulk quote now use the live phone layout.**
+- **Structure:**
+  - A "Banner + body" frame with item spacing −40, and Overlap room turned on in the mobile banner.
+  - The form card rises 40 px into the banner, as on the site at 390 wide.
+  - Below the card come the aside cards, all in one column with 20 px side padding.
+  - Each old body is kept hidden as "Old layout (before 2026-12-11)".
+- **SF-HELP-02-M Contact `34:714`:**
+  - Card `206:2088`: the same copy as desktop, with fields stacked and a full-width Send message button.
+  - Then the four "Before you write" cards.
+- **SF-TRK-01-M Track `34:823`:**
+  - Card `206:2245`: "Find your order".
+  - Then "The stages you'll see" timeline.
+  - The same layout is behind the verify sheet on SF-TRK-02-M `112:1361` (card `206:2317`). The sheet itself is unchanged.
+- **SF-QUO-01-M Bulk quote `41:1414`:**
+  - Card `207:1754`: numbered sections and a boxed item with stacked fields and a remove button, plus a dashed "Add another product" button. All details fields are stacked.
+  - Then the "How it works" timeline and the "Prefer to talk it through?" call card.
+
+**Quote verify-by-OTP states.**
+- SF-QUO-01b `113:1219` (desktop dialog) and SF-QUO-01b-M `113:1483` (phone sheet) now show the new quote layout behind the scrim. They are copies `207:1899` and `207:2066` of the new SF-QUO-01 and SF-QUO-01-M bodies.
+- Each state's own dialog or sheet content is unchanged ("Verify your mobile number", OTP boxes, "Verify & submit request").
+- The old bodies are kept hidden.
+
+Not changed, by decision: SF-SRCH-01-M (predictive overlay) and the SF-PLP-01-M filter-sheet state.
