@@ -158,3 +158,15 @@ Checked at 1440×900 (all five slides), 768×1024 and 375×812, with no sideways
 - SF-HOME-01-T tablet: the same proof at desktop sizes.
 - SF-HOME-01-M phone: the phone sizes (6px mat, 16px corners, 14px crop marks, no CMYK bar), plus the price tag on the photo, as on the live site.
 - Each screen was screenshot-checked against the live site.
+
+### Follow-up — visual editor showed the pinned hero as blank (2026-12-11)
+
+Director (verbatim): "on the home page there are issues with other section due to fixed hero section as other sections does not have background (initially visual was white bg)" — and, asked where: "it's in the visual editor".
+
+- Cause: the pinned-hero rule gave every sibling of the hero an opaque paper background. In the admin's visual editor those siblings are the hero section's own outline, toolbar and "Add section" button. The outline covers the whole section, so it painted paper over the hero, and the editor showed a blank area where the hero should be. The live site was not affected.
+- Fix (storefront a61fb2d): the sibling rule now applies only to a hero that isn't inside a section wrapper. Wrapped heroes, as in the live page and the editor, keep using the wrapper's rule, so the editor overlays stay transparent.
+- Checked in a local copy of the editor canvas with the homepage content, at 1440×900 and 375×812:
+  - the hero shows;
+  - the selection outline and toolbar work;
+  - the sections after it slide over it with solid backgrounds.
+- The public homepage is unchanged: sections are still solid and the footer is still layered above. Prettier, type-check, lint and a production build pass.
