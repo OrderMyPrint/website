@@ -136,3 +136,17 @@ Delivered (storefront f115b60): the blurred fill is gone. Each animated frame no
 - **SF-HOME-01 hero:** desktop, tablet and phone now show slide 1: ink gradient, with the photo in its frame, navy outline and hard shadow.
 - Motion (frame animation, cross-fades, pinned scroll) is described in the board notes. Figma frames are static.
 
+
+### Follow-up — framed images replaced (2026-12-11)
+
+> "mak ethe hero scetion on the home page better as the framed images looks wrost"
+
+Delivered in storefront `91b7e77`: the five shaped, animated frames (blob, orbit, drop, arch, confetti) are removed. Each slide's photo now shows **whole, uncropped**, like a printed proof:
+- the photo sits on a white mat with soft depth;
+- behind it is a sheet in the slide's accent colour (taken from its background), tilted left or right on alternate slides, as if from a stack of prints;
+- printer's crop marks frame the corners, with a small CMYK bar along the top edge;
+- the planets, drops and confetti are gone.
+
+Motion: the stack rises in and the sheet swings into place, then the stack floats gently. Pause stops the float, and reduced motion turns all of it off. On phones the photo area is the photo's size, so the price tag sits on the photo.
+
+Checked at 1440×900 (all five slides), 768×1024 and 375×812, with no sideways scroll. Type-check, lint and production build pass. Before/after screenshots are in `docs/changelog/`. Figma: not yet updated for this change.
