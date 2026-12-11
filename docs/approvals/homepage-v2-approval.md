@@ -80,3 +80,19 @@ Delivered in storefront `9761858`:
 | Accessibility | Auto-advances every 6 s, pauses on hover or keyboard focus, has a pause/play button (WCAG 2.2.2), never auto-moves with reduced motion; dots are labelled buttons; hidden slides are inert; swipe on phones. Only slide 1's headline is the page's H1. |
 
 Figma (2026-12-10): SF-HOME-01 hero updated on desktop (1440×900 screen: 79 px header + 821 px hero), tablet (834×1194: 127 + 1067) and phone (390×844) to match — dotted navy band (new `Texture / Dots` component), yellow overline rule, white headline with spectrum ending, framed photo with hard shadow, Pop / Pop Light buttons (now variants of the Button component, wired to its Label / icon properties), value points and note removed, slider dots + pause. Figma shows slide 1; slides 2–5 come from the catalogue at runtime.
+
+## Follow-up instruction (2026-12-11, Director in chat)
+
+"the img on the slider have the square shaed only on each slide make the frame to be animated and on each slide the frame must be different like circles hover around, droplets bigger size hiver etc"
+
+Delivered in storefront `adacf60`: each slide's photo has its own animated frame, in this order (repeats if more slides are added):
+
+| Slide | Frame | Motion |
+|---|---|---|
+| 1 (admin hero) | Blob | photo outline slowly morphs; two sparkles twinkle; a ring bubble floats |
+| 2 | Circle | round photo; planets circle it on two dashed rings turning opposite ways |
+| 3 | Droplet | drop-shaped photo gently wobbles; three big drops (gradient, yellow, white) bob around it |
+| 4 | Arch | arch-shaped photo; coloured ripples spread from the top corner; a yellow ball bounces |
+| 5 | Card | rounded card rocks slightly; spectrum confetti tumbles around it |
+
+Motion stops on hidden slides, when the visitor presses the slider's pause button, and entirely with reduced motion. Header + hero still fill the first screen exactly (checked 1440×900, 768×1024, 375×812; no sideways scroll). Figma not yet updated for the frames.
