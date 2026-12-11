@@ -149,4 +149,12 @@ Delivered in storefront `91b7e77`: the five shaped, animated frames (blob, orbit
 
 Motion: the stack rises in and the sheet swings into place, then the stack floats gently. Pause stops the float, and reduced motion turns all of it off. On phones the photo area is the photo's size, so the price tag sits on the photo.
 
-Checked at 1440×900 (all five slides), 768×1024 and 375×812, with no sideways scroll. Type-check, lint and production build pass. Before/after screenshots are in `docs/changelog/`. Figma: not yet updated for this change.
+Checked at 1440×900 (all five slides), 768×1024 and 375×812, with no sideways scroll. Type-check, lint and production build pass. Before/after screenshots are in `docs/changelog/`.
+
+**Figma updated (2026-12-11)** after the Director asked: "update the figma with all these changes".
+
+- New components on 03 — Components: `Proof / Crop mark` (Corner = tl, tr, bl, br) and `Proof / CMYK bar`.
+- SF-HOME-01 desktop hero and all five slides on the hero slider board (04 — Storefront Desktop): the blob, orbit, drop, arch and confetti frames and their decorations are gone. Each slide now shows the whole photo at its own proportions on a white mat, over a pinstriped sheet in its accent colour tilted 5° (left on slides 1, 3 and 5; right on 2 and 4), with crop marks and the CMYK bar. Slides are renamed "Slide N · Accent / Proof, tilt …", and the board notes now describe the proof, its motion and the reduced-motion fix (storefront 6cc4010).
+- SF-HOME-01-T tablet: the same proof at desktop sizes.
+- SF-HOME-01-M phone: the phone sizes (6px mat, 16px corners, 14px crop marks, no CMYK bar), plus the price tag on the photo, as on the live site.
+- Each screen was screenshot-checked against the live site.
