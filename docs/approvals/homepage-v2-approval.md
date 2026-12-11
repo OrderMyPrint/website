@@ -116,3 +116,9 @@ Delivered (storefront 3fb7818, pushed to main):
 - The hero stays pinned under the header and gently shrinks and dims as the page scrolls. The sections after it, and the footer, slide up over it. With reduced motion turned on, the hero still stays pinned but does not shrink or dim.
 - Checked at 1440×900 and 375×812: each photo fits fully inside its frame (measured), there is no sideways scroll, and the production build passes.
 - Figma: not yet updated for these changes.
+
+### Follow-up — photo covers the frame (2026-12-11)
+
+> "the blurry effect looks good but not upto the mark make the image covered into the frame"
+
+Delivered (storefront f115b60): the blurred fill is gone. Each animated frame now takes its photo's own proportions (measured when the photo loads), and the photo covers it edge to edge, so only the frame's rounded corners trim it. The orbit frame is now an oval, with rings that follow its shape. Checked at 1440×900 and 375×812: frame and photo proportions match (1.24 and 1.79), there is no sideways scroll, and the build passes.
