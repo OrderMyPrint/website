@@ -126,10 +126,45 @@ Each screen below now has a Page banner instance under the header. The old bread
 
 On SF-SRCH-01, the predictive-search example now sits under the header search box.
 
+### Second pass (2026-12-11, Director: "update the figma with all these changes")
+
+**Contact, Track and Bulk quote (desktop): new layouts drawn from the live pages.**
+- **How the form card rises:**
+  - The banner and body sit in a "Banner + body" frame with item spacing −208. Overlap room is turned on in the banner.
+  - The form card therefore rises 208 px into the banner, as on the site.
+  - The previous body of each screen is kept hidden as "Old layout (before 2026-12-11)" (Contact `23:1642`, Track `23:2214`, Quote `41:97`).
+- **SF-HELP-02 Contact:**
+  - Card `205:5995`: "Send us a message" head, "What is it about?" topic chips (Chip component), Your name + Mobile number, Email (optional), Message with its hint, and a Send message button with the send icon.
+  - Aside `205:5922` "Before you write": the four link cards with hard-shadow icon tiles.
+- **SF-TRK-01 Track:**
+  - Card `205:6512`: "Find your order", Order number + Mobile number, Track order button and the OTP privacy note.
+  - Aside `205:6473`: "The stages you'll see", a 5-step numbered timeline with a spectrum connector.
+- **SF-QUO-01 Bulk quote:**
+  - Card `205:9343`:
+    - Section 1, "What do you need?": a yellow number badge and a boxed item row (Item 1 / Quantity / Size, paper, finish… / remove), then a dashed "Add another product" button.
+    - Section 2, "Your details": Company, Your name, Mobile number, Email, GSTIN, Needed by, notes with hint, and a Request quotation button.
+  - Aside `205:9302`: "How it works" 4-step timeline, plus a "Prefer to talk it through?" call card.
+- **New icons:** `205:6536` plus, `205:6540` trash-2.
+
+**Mobile: Page banner now has Size = Mobile.**
+- Variants `205:9542` Ink, `205:9578` Ocean, `205:9615` Berry, `205:9652` Violet, `205:9689` Teal.
+- Specs: 390 wide, 20 px side padding, 34/40 title, 16/24 lead, chips wrap, no photo.
+
+Mobile screens now showing the banner:
+
+| Screen | Banner | Instance |
+|---|---|---|
+| SF-HELP-02-M Contact `34:714` | Ink | `205:9758` |
+| SF-HELP-01-M FAQ `34:584` | Ocean | `205:9798` |
+| SF-HELP-04-M Artwork guidelines `34:1042` | Teal | `205:9853` |
+| SF-HELP-03-M Policy `34:1168` | Violet | `205:9893` |
+| SF-CAT-01-M Category `33:484` | Ocean | `205:9929` |
+| SF-TRK-01-M Track `34:823` | Ocean | `205:9975` |
+| SF-TRK-02-M Verify sheet `112:1361` | Ocean | `205:10019` |
+| SF-QUO-01-M Bulk quote `41:1414` | Berry | `205:11472` |
+| SF-CART-01-M Cart `39:818` | Berry | `205:11517` |
+
 Still to do in Figma:
-- **Mobile screens:** they still show the old intros.
-- **Forms raised into the banner:** on Contact, Quote and Track, the form card does not yet overlap the banner.
-- **New form layouts:** these are not yet drawn in Figma:
-  - Contact: topic chips and the "Before you write" list.
-  - Quote: numbered sections and the "How it works" timeline.
-  - Track: the stages timeline.
+- **Mobile forms:** below the banner, the Contact, Track and Quote mobile forms still use their older layouts. On the site these become a single column with the form first, raised 40 px into the banner.
+- **Screens with no title block to replace:** SF-SRCH-01-M (predictive overlay) and the SF-PLP-01-M filter-sheet state.
+- **Quote follow-on states** (SF-QUO-01b OTP and others) still show the earlier form design.
