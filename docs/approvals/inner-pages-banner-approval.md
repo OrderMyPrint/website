@@ -97,4 +97,39 @@ Not changed:
 ## Status
 
 - Live once Vercel finishes deploying 200ab58.
-- Figma: not yet updated for these pages.
+- Figma: updated 2026-12-11 (see the next section).
+
+## Figma update (2026-12-11)
+
+New on 03 — Components:
+- Component set **Page banner** `202:1010`.
+  - Variants: Tone = Ink / Ocean / Berry / Violet / Teal × Size = Default / Compact.
+  - Properties: Breadcrumb, Overline, Title, Lead, Show lead, Show chips, Show media, Overlap room.
+- Component **Banner chip** `202:637`, with a Label property and an Icon swap.
+- Lucide icons: `202:599` phone, `202:602` clock, `202:606` file-check-2, `202:611` book-open, `202:615` tag, `202:619` layout-dashboard, `202:625` message-circle, `202:628` send, `202:632` receipt.
+
+Each screen below now has a Page banner instance under the header. The old breadcrumb and title block were removed. All copy is taken from the live pages.
+
+| Screen | Banner | Instance |
+|---|---|---|
+| SF-HELP-02 Contact `23:1563` | Ink | `204:3478` |
+| SF-HELP-01 FAQ `23:1368` | Ocean | `204:3519` |
+| SF-HELP-04 Artwork guidelines `23:1936` | Teal + photo | `204:3597` |
+| SF-HELP-03 Policy template `23:1778` | Violet, compact | `204:3652` |
+| SF-PLP-01 All products `22:900` | Ink, compact | `204:3707` |
+| SF-CAT-01 Category `22:519` | Ocean + photo | `204:3774` |
+| SF-SRCH-01 Search `22:1371` | Violet, compact | `204:3821` |
+| SF-TRK-01 Track order `23:2146` | Ocean | `204:3861` |
+| SF-QUO-01 Bulk quote `41:2` | Berry | `204:7037` |
+| SF-CART-01 Cart `35:2` | Berry, compact | `204:7101` |
+| SF-CART-02 Empty cart `35:303` | Berry, compact | `204:7156` |
+
+On SF-SRCH-01, the predictive-search example now sits under the header search box.
+
+Still to do in Figma:
+- **Mobile screens:** they still show the old intros.
+- **Forms raised into the banner:** on Contact, Quote and Track, the form card does not yet overlap the banner.
+- **New form layouts:** these are not yet drawn in Figma:
+  - Contact: topic chips and the "Before you write" list.
+  - Quote: numbered sections and the "How it works" timeline.
+  - Track: the stages timeline.
