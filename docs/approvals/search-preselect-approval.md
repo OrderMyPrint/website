@@ -35,3 +35,25 @@ How it decides:
 - Unit tests for the matcher (`src/lib/searchMatch.test.ts`, 9 tests). Full suite: 32 passed. Type check, lint and production build all pass, and the product page is still pre-rendered.
 - In the browser, these searches behaved as in the table above: "Matte lamination visiting card", "double sided rounded visiting cards", "dtf stickers", "stickers", "matte", "matte visiting cards", "glossy lamination" and "corporate t-shirts front and back".
 - Price check: Visiting Cards, 500 pcs. The estimate is ₹1,652.00 with the default Soft-touch finish and ₹1,557.60 with Matte lamination.
+
+## Follow-up: quantity (2026-12-11, Director in chat)
+
+"check it on the live site, and the search does not take the quantity i said"
+
+Delivered in storefront `4d0ce8d`. The quantity in a search now goes onto the product page with the options. For example, "500 matte lamination visiting cards" opens `/products/visiting-cards?finish=matte&qty=500`.
+
+| Search | Opens with |
+|---|---|
+| "500 matte lamination visiting cards" | Matte lamination, 500 cards |
+| "matte lamination visiting card 1000 pcs" | Matte lamination, 1,000 cards (₹2,761.20 estimate) |
+| "qty 250 double sided visiting cards" | Double-sided, 250 cards |
+| "kraft 350 visiting cards" | Kraft 350 GSM paper; quantity unchanged (350 is the paper weight) |
+| "100 corporate t-shirts front and back" | Front + Back print, 100 pieces, with the page's usual size mix scaled to 100 |
+
+Rules for reading a quantity:
+- Accepted forms: "1,000", "2k", "250pcs", "qty 250", and a plain number before or after the product name.
+- Sizes and weights are not quantities: "350 gsm", "85 x 55", and "kraft 350", where the number belongs to that option's name.
+- A number is read as the quantity only when nothing else claims it. "300 visiting cards" is 300 cards, not Classic Matte 300 GSM.
+- If the quantity is below the product's minimum, the page says so, as it would for a typed quantity.
+
+Checks: 37 unit tests pass, along with type check, lint and production build. The searches above were checked in the browser and on the live site.
