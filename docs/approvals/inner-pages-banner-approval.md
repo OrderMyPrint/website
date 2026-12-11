@@ -182,6 +182,7 @@ Mobile screens now showing the banner:
 - **SF-QUO-01-M Bulk quote `41:1414`:**
   - Card `207:1754`: numbered sections and a boxed item with stacked fields and a remove button, plus a dashed "Add another product" button. All details fields are stacked.
   - Then the "How it works" timeline and the "Prefer to talk it through?" call card.
+  - Remove (bin) button, matching the live site at ≤767 px: on its own line, aligned right, 44×44, 1 px border, 8 px radius. Same fix on the SF-QUO-01b-M copy.
 
 **Quote verify-by-OTP states.**
 - SF-QUO-01b `113:1219` (desktop dialog) and SF-QUO-01b-M `113:1483` (phone sheet) now show the new quote layout behind the scrim. They are copies `207:1899` and `207:2066` of the new SF-QUO-01 and SF-QUO-01-M bodies.
