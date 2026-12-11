@@ -96,3 +96,23 @@ Delivered in storefront `adacf60` (fixes `3878c89`: pausing no longer hides the 
 | 5 | Card | rounded card rocks slightly; spectrum confetti tumbles around it |
 
 Motion stops on hidden slides, when the visitor presses the slider's pause button, and entirely with reduced motion. Header + hero still fill the first screen exactly (checked 1440×900, 768×1024, 375×812; no sideways scroll). Figma not yet updated for the frames.
+
+## Director follow-up — hero backgrounds, photo fit, pinned scroll (2026-12-11)
+
+Director requests (verbatim):
+
+> "and the background of the hero must have different graphics on each slide (currently dots) and each must have different gradient colored background"
+
+> "also the mockup photos shown in each frame on the hero section are not uptomark the photo must be properly visible currently the photo is cut down in the frames"
+
+> "also the hero section must be fixed so that during the scroll it looks like the hero section hides into the behind and the below other sections comes upward during or after scroll"
+
+> "each photo into the hero section must be respectively come into the frame only current change looks even worse then before"
+
+Delivered (storefront 3fb7818, pushed to main):
+
+- Each slide has its own gradient and pattern, cross-fading with the slide: ink (dots), ocean (pinstripes), berry (grid), violet (rings), teal (chevrons).
+- The animated frame keeps its shape. A soft, blurred copy of the photo fills it, and the whole photo sits inside at its real proportions, so nothing is cut off. A first try with coloured backplates was rejected by the Director ("looks even worse") and replaced the same day.
+- The hero stays pinned under the header and gently shrinks and dims as the page scrolls. The sections after it, and the footer, slide up over it. With reduced motion turned on, the hero still stays pinned but does not shrink or dim.
+- Checked at 1440×900 and 375×812: each photo fits fully inside its frame (measured), there is no sideways scroll, and the production build passes.
+- Figma: not yet updated for these changes.
